@@ -1,0 +1,26 @@
+# From the release download, never in git
+/models/
+/site/
+*.onnx
+*.pt
+*.pth
+*.npy
+*.npz
+*.zip
+
+# Data and training output
+/data/
+/runs/
+/outputs/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store

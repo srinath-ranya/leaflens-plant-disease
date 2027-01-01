@@ -1,0 +1,112 @@
+source,source_label,crop,disease
+# Labels are matched after normalising: lowercase, every run of non-letters/digits -> "_", trimmed.
+# source "*" = applies to any source. Source-specific rows win over "*".
+# Folder names below are from memory: run build_dataset.py --report and fix any "UNMAPPED" labels it lists.
+# --- PlantVillage-style names (also used by many Kaggle re-uploads) ---
+*,tomato_bacterial_spot,tomato,bacterial_spot
+*,tomato_early_blight,tomato,early_blight
+*,tomato_late_blight,tomato,late_blight
+*,tomato_leaf_mold,tomato,leaf_mold
+*,tomato_septoria_leaf_spot,tomato,septoria_leaf_spot
+*,tomato_spider_mites_two_spotted_spider_mite,tomato,spider_mites
+*,tomato_target_spot,tomato,target_spot
+*,tomato_tomato_yellow_leaf_curl_virus,tomato,yellow_leaf_curl_virus
+*,tomato_tomato_yellowleaf_curl_virus,tomato,yellow_leaf_curl_virus
+# (above: pv15 / emmarex folder "Tomato__Tomato_YellowLeaf__Curl_Virus", found unmapped by analyse_datasets.py, 4 Dec 2026)
+*,tomato_tomato_mosaic_virus,tomato,mosaic_virus
+*,tomato_healthy,tomato,healthy
+*,potato_early_blight,potato,early_blight
+*,potato_late_blight,potato,late_blight
+*,potato_healthy,potato,healthy
+*,corn_maize_cercospora_leaf_spot_gray_leaf_spot,maize,gray_leaf_spot
+*,corn_maize_common_rust,maize,common_rust
+*,corn_maize_northern_leaf_blight,maize,northern_leaf_blight
+*,corn_maize_healthy,maize,healthy
+# PlantVillage crops outside the 5 project crops (added 5 Dec 2026 for the PlantDoc lab-to-field test; --crops still filters them out by default)
+*,apple_apple_scab,apple,scab
+*,apple_black_rot,apple,black_rot
+*,apple_cedar_apple_rust,apple,rust
+*,apple_healthy,apple,healthy
+*,blueberry_healthy,blueberry,healthy
+*,cherry_including_sour_healthy,cherry,healthy
+*,cherry_including_sour_powdery_mildew,cherry,powdery_mildew
+*,grape_black_rot,grape,black_rot
+*,grape_esca_black_measles,grape,esca
+*,grape_healthy,grape,healthy
+*,grape_leaf_blight_isariopsis_leaf_spot,grape,leaf_blight
+*,orange_haunglongbing_citrus_greening,orange,citrus_greening
+*,peach_bacterial_spot,peach,bacterial_spot
+*,peach_healthy,peach,healthy
+*,pepper_bell_bacterial_spot,bell_pepper,bacterial_spot
+*,pepper_bell_healthy,bell_pepper,healthy
+*,raspberry_healthy,raspberry,healthy
+*,soybean_healthy,soybean,healthy
+*,squash_powdery_mildew,squash,powdery_mildew
+*,strawberry_healthy,strawberry,healthy
+*,strawberry_leaf_scorch,strawberry,leaf_scorch
+# --- PlantDoc names ---
+*,tomato_early_blight_leaf,tomato,early_blight
+*,tomato_leaf_bacterial_spot,tomato,bacterial_spot
+*,tomato_leaf_late_blight,tomato,late_blight
+*,tomato_leaf_mosaic_virus,tomato,mosaic_virus
+*,tomato_leaf_yellow_virus,tomato,yellow_leaf_curl_virus
+*,tomato_mold_leaf,tomato,leaf_mold
+*,tomato_septoria_leaf_spot,tomato,septoria_leaf_spot
+*,tomato_two_spotted_spider_mites_leaf,tomato,spider_mites
+*,tomato_leaf,tomato,healthy
+plantdoc,Potato leaf,potato,healthy
+*,potato_leaf_early_blight,potato,early_blight
+*,potato_leaf_late_blight,potato,late_blight
+*,corn_gray_leaf_spot,maize,gray_leaf_spot
+*,corn_leaf_blight,maize,northern_leaf_blight
+*,corn_rust_leaf,maize,common_rust
+# PlantDoc crops outside the 5 project crops (added 5 Dec 2026). "Apple rust leaf" = cedar apple rust; "Bell_pepper leaf spot" = bacterial spot (as in the PlantDoc paper, VERIFY)
+*,apple_scab_leaf,apple,scab
+*,apple_leaf,apple,healthy
+*,apple_rust_leaf,apple,rust
+*,bell_pepper_leaf,bell_pepper,healthy
+*,bell_pepper_leaf_spot,bell_pepper,bacterial_spot
+*,blueberry_leaf,blueberry,healthy
+*,cherry_leaf,cherry,healthy
+*,peach_leaf,peach,healthy
+*,raspberry_leaf,raspberry,healthy
+*,soyabean_leaf,soybean,healthy
+*,squash_powdery_mildew_leaf,squash,powdery_mildew
+*,strawberry_leaf,strawberry,healthy
+*,grape_leaf,grape,healthy
+*,grape_leaf_black_rot,grape,black_rot
+# --- Paddy Doctor ---
+paddy_doctor,bacterial_leaf_blight,rice,bacterial_leaf_blight
+paddy_doctor,bacterial_leaf_streak,rice,bacterial_leaf_streak
+paddy_doctor,bacterial_panicle_blight,rice,bacterial_panicle_blight
+paddy_doctor,blast,rice,blast
+paddy_doctor,brown_spot,rice,brown_spot
+paddy_doctor,dead_heart,rice,dead_heart
+paddy_doctor,downy_mildew,rice,downy_mildew
+paddy_doctor,hispa,rice,hispa
+paddy_doctor,tungro,rice,tungro
+paddy_doctor,normal,rice,healthy
+# --- Rice (Sethy et al.) ---
+rice_sethy,bacterialblight,rice,bacterial_leaf_blight
+rice_sethy,blast,rice,blast
+rice_sethy,brownspot,rice,brown_spot
+rice_sethy,tungro,rice,tungro
+# --- Potato, uncontrolled environment (VERIFY class names) ---
+potato_field,healthy,potato,healthy
+potato_field,phytopthora,potato,late_blight
+potato_field,phytophthora,potato,late_blight
+potato_field,fungi,potato,fungal_other
+potato_field,virus,potato,viral
+potato_field,bacteria,potato,bacterial
+potato_field,pest,potato,pest_damage
+potato_field,nematode,potato,nematode
+# --- Cotton (VERIFY class names; depends on which upload you attach) ---
+cotton,fresh_cotton_leaf,cotton,healthy
+cotton,diseased_cotton_leaf,cotton,diseased_unspecified
+cotton,fresh_cotton_plant,cotton,healthy
+cotton,diseased_cotton_plant,cotton,diseased_unspecified
+cotton,bacterial_blight,cotton,bacterial_blight
+cotton,curl_virus,cotton,leaf_curl_virus
+cotton,fussarium_wilt,cotton,fusarium_wilt
+cotton,fusarium_wilt,cotton,fusarium_wilt
+cotton,healthy,cotton,healthy

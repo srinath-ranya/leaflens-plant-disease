@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LeafLens: plant disease diagnosis from leaf photos, tested on real field photos"
+authors:
+  - family-names: "Ranya"
+    given-names: "Srinath"
+  - family-names: "Kabra"
+    given-names: "Ayush"
+license: MIT
+version: "1.0"
+repository-code: "https://github.com/srinath-ranya/leaflens-plant-disease"

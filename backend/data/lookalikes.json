@@ -1,0 +1,23 @@
+{
+  "_note": "disease pairs the models confuse on field photos (PlantDoc test error sort). When the top two answers are one of these pairs, the app shows both with what to look for. General guidance; confirm with a local extension office (KVK).",
+  "pairs": [
+    ["potato__early_blight", "potato__late_blight"],
+    ["tomato__early_blight", "tomato__late_blight"],
+    ["maize__gray_leaf_spot", "maize__northern_leaf_blight"],
+    ["maize__common_rust", "maize__northern_leaf_blight"],
+    ["tomato__bacterial_spot", "tomato__septoria_leaf_spot"],
+    ["tomato__early_blight", "tomato__septoria_leaf_spot"],
+    ["tomato__bacterial_spot", "tomato__early_blight"]
+  ],
+  "look_for": {
+    "potato__early_blight": "Dark brown spots with rings inside (like a target), often with a yellow edge, starting on older lower leaves; spots stay fairly small and are often limited by the veins.",
+    "potato__late_blight": "Large, irregular, water-soaked patches (pale green turning dark brown) that spread fast in cool, wet weather; in humid conditions a white fuzzy growth appears on the underside at the edge of the patch; stems can turn dark too.",
+    "tomato__early_blight": "Dark brown spots with rings inside (like a target), often with a yellow edge, starting on older lower leaves.",
+    "tomato__late_blight": "Large, irregular, water-soaked grey-green to dark brown patches that spread fast in cool, wet weather; white fuzzy growth on the underside in humid conditions; brown greasy patches on fruit.",
+    "maize__gray_leaf_spot": "Narrow, rectangular grey to tan stripes with straight, parallel sides, held between the leaf veins, usually 1-6 cm long.",
+    "maize__northern_leaf_blight": "Long, cigar-shaped grey-green to tan lesions, 2.5-15 cm, with tapered ends; they are wider and not boxed in by the veins.",
+    "maize__common_rust": "Small, raised, cinnamon-brown powdery pustules scattered on both sides of the leaf; rubbing them leaves a rusty powder on your finger.",
+    "tomato__bacterial_spot": "Many small (up to 3 mm) dark, greasy-looking spots, sometimes with a yellow edge, without a pale centre; raised scabby spots can appear on fruit.",
+    "tomato__septoria_leaf_spot": "Many small round spots with a dark border and a grey or tan centre that has tiny black dots in it (use a magnifier); starts on lower leaves; fruit is not affected."
+  }
+}

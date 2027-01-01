@@ -1,0 +1,22 @@
+{
+  "_note": "General, non-prescriptive guidance only. Have it reviewed by an agronomist/KVK before showing to farmers. No chemical names or doses on purpose.",
+  "tomato__early_blight": {"name": "Tomato early blight", "advice": "Remove and destroy lower infected leaves. Avoid wetting leaves when watering; water at the base. Rotate crops. Ask your KVK about a suitable fungicide."},
+  "tomato__late_blight": {"name": "Tomato late blight", "advice": "Spreads fast in cool, wet weather. Remove infected plants promptly and do not compost them. Contact your KVK quickly for a control plan."},
+  "tomato__yellow_leaf_curl_virus": {"name": "Tomato yellow leaf curl virus", "advice": "Spread by whiteflies. Remove infected plants, control whiteflies, and use resistant varieties next season."},
+  "tomato__healthy": {"name": "Tomato: looks healthy", "advice": "No disease detected on this leaf. Keep checking a few plants each week."},
+  "potato__early_blight": {"name": "Potato early blight", "advice": "Remove infected leaves, avoid overhead watering, and rotate crops. Ask your KVK about control options."},
+  "potato__late_blight": {"name": "Potato late blight", "advice": "Serious and fast-spreading in cool, humid weather. Remove infected plants and contact your KVK quickly."},
+  "potato__healthy": {"name": "Potato: looks healthy", "advice": "No disease detected on this leaf."},
+  "rice__blast": {"name": "Rice blast", "advice": "Favoured by high nitrogen and humid weather. Avoid excess nitrogen fertiliser; consult your KVK for control measures."},
+  "rice__brown_spot": {"name": "Rice brown spot", "advice": "Often linked to poor soil nutrition. Get a soil test and consult your KVK."},
+  "rice__bacterial_leaf_blight": {"name": "Rice bacterial leaf blight", "advice": "Avoid excess nitrogen and keep field drainage good. Use resistant varieties; consult your KVK."},
+  "rice__tungro": {"name": "Rice tungro", "advice": "Virus spread by leafhoppers. Remove infected plants early and consult your KVK about leafhopper control."},
+  "rice__healthy": {"name": "Rice: looks healthy", "advice": "No disease detected on this leaf."},
+  "maize__common_rust": {"name": "Maize common rust", "advice": "Use resistant hybrids next season. Consult your KVK if spreading widely."},
+  "maize__northern_leaf_blight": {"name": "Maize northern leaf blight", "advice": "Rotate crops and manage residue. Consult your KVK about control options."},
+  "maize__gray_leaf_spot": {"name": "Maize gray leaf spot", "advice": "Rotate crops and reduce residue. Consult your KVK."},
+  "maize__healthy": {"name": "Maize: looks healthy", "advice": "No disease detected on this leaf."},
+  "cotton__leaf_curl_virus": {"name": "Cotton leaf curl virus", "advice": "Spread by whiteflies. Remove infected plants early and consult your KVK about whitefly control."},
+  "cotton__bacterial_blight": {"name": "Cotton bacterial blight", "advice": "Use clean seed and resistant varieties. Consult your KVK."},
+  "cotton__healthy": {"name": "Cotton: looks healthy", "advice": "No disease detected on this leaf."}
+}

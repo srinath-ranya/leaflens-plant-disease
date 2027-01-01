@@ -1,0 +1,268 @@
+{
+ "examples": [
+  {
+   "source": "plantdoc",
+   "label": "tomato__bacterial_spot",
+   "pred": "tomato__septoria_leaf_spot",
+   "pred_with_crop": "tomato__septoria_leaf_spot",
+   "category": "C",
+   "sim_true": 0.6460415124893188,
+   "sim_pred": 0.938738226890564,
+   "n_train_field_true": 269,
+   "n_train_lab_true": 1489
+  },
+  {
+   "source": "plantdoc",
+   "label": "maize__common_rust",
+   "pred": "maize__northern_leaf_blight",
+   "pred_with_crop": "maize__northern_leaf_blight",
+   "category": "C",
+   "sim_true": 0.44932055473327637,
+   "sim_pred": 0.8934009075164795,
+   "n_train_field_true": 166,
+   "n_train_lab_true": 835
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__yellow_leaf_curl_virus",
+   "pred": "tomato__mosaic_virus",
+   "pred_with_crop": "tomato__mosaic_virus",
+   "category": "C",
+   "sim_true": 0.8010385036468506,
+   "sim_pred": 0.9182363152503967,
+   "n_train_field_true": 616,
+   "n_train_lab_true": 3749
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__early_blight",
+   "pred": "tomato__septoria_leaf_spot",
+   "pred_with_crop": "tomato__septoria_leaf_spot",
+   "category": "C",
+   "sim_true": 0.5426527261734009,
+   "sim_pred": 0.9606936573982239,
+   "n_train_field_true": 206,
+   "n_train_lab_true": 700
+  },
+  {
+   "source": "plantdoc",
+   "label": "potato__late_blight",
+   "pred": "potato__early_blight",
+   "pred_with_crop": "potato__early_blight",
+   "category": "C",
+   "sim_true": 0.7667779922485352,
+   "sim_pred": 0.9546505212783813,
+   "n_train_field_true": 252,
+   "n_train_lab_true": 700
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__mosaic_virus",
+   "pred": "tomato__healthy",
+   "pred_with_crop": "tomato__healthy",
+   "category": "C",
+   "sim_true": 0.5877499580383301,
+   "sim_pred": 0.7035909295082092,
+   "n_train_field_true": 221,
+   "n_train_lab_true": 261
+  },
+  {
+   "source": "plantdoc",
+   "label": "potato__early_blight",
+   "pred": "potato__late_blight",
+   "pred_with_crop": "potato__late_blight",
+   "category": "C",
+   "sim_true": 0.9199987649917603,
+   "sim_pred": 0.9402369260787964,
+   "n_train_field_true": 335,
+   "n_train_lab_true": 700
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__leaf_mold",
+   "pred": "tomato__septoria_leaf_spot",
+   "pred_with_crop": "tomato__septoria_leaf_spot",
+   "category": "C",
+   "sim_true": 0.36559048295021057,
+   "sim_pred": 0.736404299736023,
+   "n_train_field_true": 247,
+   "n_train_lab_true": 667
+  },
+  {
+   "source": "plantdoc",
+   "label": "bell_pepper__bacterial_spot",
+   "pred": "apple__rust",
+   "pred_with_crop": "bell_pepper__bacterial_spot",
+   "category": "W",
+   "sim_true": 0.2630307376384735,
+   "sim_pred": 0.44692331552505493,
+   "n_train_field_true": 251,
+   "n_train_lab_true": 694
+  },
+  {
+   "source": "plantdoc",
+   "label": "potato__early_blight",
+   "pred": "tomato__late_blight",
+   "pred_with_crop": "potato__late_blight",
+   "category": "W",
+   "sim_true": 0.7515639066696167,
+   "sim_pred": 0.8171548843383789,
+   "n_train_field_true": 335,
+   "n_train_lab_true": 700
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__leaf_mold",
+   "pred": "apple__scab",
+   "pred_with_crop": "tomato__late_blight",
+   "category": "W",
+   "sim_true": 0.2319817841053009,
+   "sim_pred": 0.5708674192428589,
+   "n_train_field_true": 247,
+   "n_train_lab_true": 667
+  },
+  {
+   "source": "plantdoc",
+   "label": "potato__late_blight",
+   "pred": "tomato__late_blight",
+   "pred_with_crop": "potato__late_blight",
+   "category": "X",
+   "sim_true": 0.4854930341243744,
+   "sim_pred": 0.7298777103424072,
+   "n_train_field_true": 252,
+   "n_train_lab_true": 700
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__early_blight",
+   "pred": "potato__early_blight",
+   "pred_with_crop": "tomato__bacterial_spot",
+   "category": "X",
+   "sim_true": 0.6927525997161865,
+   "sim_pred": 0.9829368591308594,
+   "n_train_field_true": 206,
+   "n_train_lab_true": 700
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__septoria_leaf_spot",
+   "pred": "tomato__bacterial_spot",
+   "pred_with_crop": "tomato__bacterial_spot",
+   "category": "R",
+   "sim_true": 0.6711510419845581,
+   "sim_pred": 0.7636760473251343,
+   "n_train_field_true": 412,
+   "n_train_lab_true": 1240
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__leaf_mold",
+   "pred": "tomato__healthy",
+   "pred_with_crop": "tomato__healthy",
+   "category": "R",
+   "sim_true": 0.2740636467933655,
+   "sim_pred": 0.5844905376434326,
+   "n_train_field_true": 247,
+   "n_train_lab_true": 667
+  },
+  {
+   "source": "plantdoc",
+   "label": "apple__rust",
+   "pred": "apple__healthy",
+   "pred_with_crop": "apple__healthy",
+   "category": "R",
+   "sim_true": 0.7432129383087158,
+   "sim_pred": 0.7916240692138672,
+   "n_train_field_true": 181,
+   "n_train_lab_true": 191
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__bacterial_spot",
+   "pred": "tomato__septoria_leaf_spot",
+   "pred_with_crop": "tomato__septoria_leaf_spot",
+   "category": "S",
+   "sim_true": 0.5379428863525391,
+   "sim_pred": 0.5899679660797119,
+   "n_train_field_true": 269,
+   "n_train_lab_true": 1489
+  },
+  {
+   "source": "plantdoc",
+   "label": "tomato__bacterial_spot",
+   "pred": "tomato__early_blight",
+   "pred_with_crop": "tomato__early_blight",
+   "category": "L",
+   "sim_true": 0.5703476667404175,
+   "sim_pred": 0.8930408358573914,
+   "n_train_field_true": 269,
+   "n_train_lab_true": 1489
+  },
+  {
+   "source": "plantdoc",
+   "label": "raspberry__healthy",
+   "pred": "strawberry__healthy",
+   "pred_with_crop": "raspberry__healthy",
+   "category": "L",
+   "sim_true": 0.7587686777114868,
+   "sim_pred": 0.9116553068161011,
+   "n_train_field_true": 474,
+   "n_train_lab_true": 257
+  },
+  {
+   "source": "plantdoc",
+   "label": "soybean__healthy",
+   "pred": "cherry__healthy",
+   "pred_with_crop": "soybean__healthy",
+   "category": "O",
+   "sim_true": 0.42095884680747986,
+   "sim_pred": 0.6405271887779236,
+   "n_train_field_true": 246,
+   "n_train_lab_true": 3563
+  },
+  {
+   "source": "plantdoc",
+   "label": "maize__gray_leaf_spot",
+   "pred": "maize__northern_leaf_blight",
+   "pred_with_crop": "maize__northern_leaf_blight",
+   "category": "O",
+   "sim_true": 0.5682227611541748,
+   "sim_pred": 0.702470064163208,
+   "n_train_field_true": 98,
+   "n_train_lab_true": 359
+  },
+  {
+   "source": "cotton",
+   "label": "cotton__bacterial_blight",
+   "pred": "cotton__fusarium_wilt",
+   "pred_with_crop": "cotton__fusarium_wilt",
+   "category": "Z",
+   "sim_true": 0.4374062716960907,
+   "sim_pred": 0.8429178595542908,
+   "n_train_field_true": 83,
+   "n_train_lab_true": 0
+  },
+  {
+   "source": "cotton",
+   "label": "cotton__healthy",
+   "pred": "cotton__bacterial_blight",
+   "pred_with_crop": "cotton__bacterial_blight",
+   "category": "Z",
+   "sim_true": 0.3329276144504547,
+   "sim_pred": 0.8956900835037231,
+   "n_train_field_true": 551,
+   "n_train_lab_true": 0
+  },
+  {
+   "source": "cotton",
+   "label": "cotton__fusarium_wilt",
+   "pred": "cotton__healthy",
+   "pred_with_crop": "cotton__healthy",
+   "category": "Z",
+   "sim_true": 0.569524884223938,
+   "sim_pred": 0.9121731519699097,
+   "n_train_field_true": 33,
+   "n_train_lab_true": 0
+  }
+ ]
+}

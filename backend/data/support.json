@@ -1,0 +1,40 @@
+{
+ "models": [
+  "convnext-combined"
+ ],
+ "source": "field test photos (PlantDoc + cotton), deployed ConvNeXt-T, D42",
+ "levels": [
+  {
+   "id": "close",
+   "name": "Close match",
+   "min_sim": 0.95,
+   "val_acc": 0.965034965034965,
+   "test_acc": 0.9694915254237289,
+   "test_n": 295
+  },
+  {
+   "id": "similar",
+   "name": "Similar",
+   "min_sim": 0.9,
+   "val_acc": 0.8333333333333334,
+   "test_acc": 0.8521739130434782,
+   "test_n": 115
+  },
+  {
+   "id": "loose",
+   "name": "Loose match",
+   "min_sim": 0.8,
+   "val_acc": 0.7619047619047619,
+   "test_acc": 0.7521367521367521,
+   "test_n": 117
+  },
+  {
+   "id": "unlike",
+   "name": "Unlike the training photos",
+   "min_sim": -1.0,
+   "val_acc": 0.5,
+   "test_acc": 0.5409836065573771,
+   "test_n": 183
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+# Where each dataset lives on your computer: replace every /path/to/ with your own folder (links: DATA.md).
+# Used by scripts/build_dataset.py and scripts/analyse_datasets.py.
+
+sources:
+  pv15:
+    # kaggle.com/datasets/emmarex/plantdisease (20,638 images)
+    root: /path/to/datasets/pv15_emmarex_plantdisease/PlantVillage
+    domain: lab
+    licence: "none stated on Kaggle"
+    priority: 10
+    enabled: false
+    family: plantvillage    # analyse_datasets.py: pv15 is a subset of pv38, so their mutual copies are not cross-dataset duplicates
+    name_tag: true          # analyse_datasets.py: PlantVillage filename collection tag as metadata
+
+  pv38:
+    # Mohanty et al. 2016 release (colour only) (54,305 images).
+    root: /path/to/datasets/plantvillage/color
+    domain: lab
+    licence: "CC BY-NC-SA 4.0 (Kaggle mirror abdallahalidev, checked 2026-12-08; authors' release HF mohanty/PlantVillage is CC BY-SA 3.0)"
+    priority: 10
+    enabled: false
+    family: plantvillage    # analyse_datasets.py: pv15 is a subset of pv38, so their mutual copies are not cross-dataset duplicates
+    name_tag: true          # analyse_datasets.py: PlantVillage filename collection tag as metadata
+
+  # --- Field photos ---
+  plantdoc:
+    # github.com/pratikkayal/PlantDoc-Dataset (master zip): train/ and test/ folders, one sub-folder per class (28 classes)
+    root: /path/to/datasets/plantdoc/PlantDoc-Dataset-master
+    domain: field
+    licence: "CC BY 4.0 (confirmed 2026-12-05)"
+    priority: 80
+    enabled: true
+
+  cotton:
+    # Mendeley 10.17632/74jsdxtmx2.3, Cotton-Original.zip only (SHA-256 verified). <class>/<severity>/<image>; healthy has no severity level
+    root: /path/to/datasets/cotton_74jsdxtmx2/Cotton-Original
+    class_depth: 0
+    path_meta: {severity: 1}   # analyse_datasets.py: folder below the class = severity (mild / moderate / critical)
+    domain: field
+    licence: "CC BY 4.0 (Mendeley 10.17632/74jsdxtmx2.3, checked 2026-12-08)"
+    priority: 85
+    enabled: true
+
+  paddy_doctor:
+    # Kaggle competition paddy-disease-classification: train_images/<class>/*.jpg (test_images are unlabelled, not used)
+    root: /path/to/datasets/paddy_doctor/train_images
+    metadata:                  # analyse_datasets.py: per-image rice variety and plant age (days) from the competition's train.csv
+      csv: /path/to/datasets/paddy_doctor/train.csv
+      key: image_id
+      columns: [variety, age]
+    split_groups: [variety, age]   # analyse_datasets.py: capture session = variety + age (98% of nearest neighbours share it)
+    domain: field
+    licence: "CC BY 4.0 on IEEE DataPort; Kaggle competition terms not confirmed"
+    priority: 100
+    enabled: true

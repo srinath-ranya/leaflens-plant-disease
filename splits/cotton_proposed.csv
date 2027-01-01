@@ -1,0 +1,981 @@
+relpath,split,source
+cotton/healthy/20241029_131516.jpg,train,cotton
+cotton/healthy/20241029_132917.jpg,train,cotton
+cotton/healthy/20241029_132957.jpg,test,cotton
+cotton/healthy/20241029_133002.jpg,train,cotton
+cotton/healthy/20241029_133009.jpg,train,cotton
+cotton/healthy/20241029_133435.jpg,val,cotton
+cotton/healthy/20241029_133442.jpg,train,cotton
+cotton/healthy/20241029_133505.jpg,train,cotton
+cotton/healthy/20241029_133515.jpg,train,cotton
+cotton/healthy/20241029_133539.jpg,train,cotton
+cotton/healthy/20241029_133544.jpg,train,cotton
+cotton/healthy/20241029_133619.jpg,train,cotton
+cotton/healthy/20241029_133643.jpg,train,cotton
+cotton/healthy/20241029_133653.jpg,train,cotton
+cotton/healthy/20241029_133658.jpg,train,cotton
+cotton/healthy/20241029_133712.jpg,train,cotton
+cotton/healthy/20241029_133758.jpg,train,cotton
+cotton/healthy/20241029_133816.jpg,test,cotton
+cotton/healthy/20241029_133820.jpg,train,cotton
+cotton/healthy/20241029_133832.jpg,train,cotton
+cotton/healthy/20241029_133836.jpg,val,cotton
+cotton/healthy/20241029_133843.jpg,train,cotton
+cotton/healthy/20241029_133900.jpg,train,cotton
+cotton/healthy/20241029_133903.jpg,train,cotton
+cotton/healthy/20241029_133939.jpg,val,cotton
+cotton/healthy/20241029_133949.jpg,train,cotton
+cotton/healthy/20241029_133954.jpg,train,cotton
+cotton/healthy/20241029_133958.jpg,train,cotton
+cotton/healthy/20241029_134002.jpg,train,cotton
+cotton/healthy/20241029_134009.jpg,test,cotton
+cotton/healthy/20241029_134013.jpg,test,cotton
+cotton/healthy/20241029_134022.jpg,val,cotton
+cotton/healthy/20241029_134058.jpg,train,cotton
+cotton/healthy/20241029_134101.jpg,train,cotton
+cotton/healthy/20241029_134109.jpg,val,cotton
+cotton/healthy/20241029_134118.jpg,test,cotton
+cotton/healthy/20241029_134122.jpg,train,cotton
+cotton/healthy/20241029_134136.jpg,test,cotton
+cotton/healthy/20241029_134141.jpg,train,cotton
+cotton/healthy/20241029_134147.jpg,train,cotton
+cotton/healthy/20241029_134204.jpg,train,cotton
+cotton/healthy/20241029_134215.jpg,train,cotton
+cotton/healthy/20241029_134221.jpg,train,cotton
+cotton/healthy/20241029_134257.jpg,train,cotton
+cotton/healthy/20241029_134303.jpg,train,cotton
+cotton/healthy/20241029_134309.jpg,train,cotton
+cotton/healthy/20241029_134333.jpg,train,cotton
+cotton/healthy/20241029_134355.jpg,train,cotton
+cotton/healthy/20241029_134400.jpg,test,cotton
+cotton/healthy/20241029_134415.jpg,train,cotton
+cotton/healthy/20241029_134434.jpg,train,cotton
+cotton/healthy/20241029_134438.jpg,train,cotton
+cotton/healthy/20241029_134442.jpg,train,cotton
+cotton/healthy/20241029_134459.jpg,train,cotton
+cotton/healthy/20241029_135021.jpg,train,cotton
+cotton/healthy/20241029_135024.jpg,train,cotton
+cotton/healthy/20241029_135033.jpg,train,cotton
+cotton/healthy/20241029_135039.jpg,train,cotton
+cotton/healthy/20241029_135042.jpg,train,cotton
+cotton/healthy/20241029_135149.jpg,train,cotton
+cotton/healthy/20241029_135203.jpg,train,cotton
+cotton/healthy/20241029_135211.jpg,train,cotton
+cotton/healthy/20241029_135312.jpg,train,cotton
+cotton/healthy/20241029_135319.jpg,val,cotton
+cotton/healthy/20241029_135417.jpg,val,cotton
+cotton/healthy/20241029_135420.jpg,train,cotton
+cotton/healthy/20241029_135423.jpg,train,cotton
+cotton/healthy/20241029_135426.jpg,test,cotton
+cotton/healthy/20241029_135433.jpg,train,cotton
+cotton/healthy/20241029_135437.jpg,train,cotton
+cotton/healthy/20241029_135449.jpg,train,cotton
+cotton/healthy/20241029_135456.jpg,train,cotton
+cotton/healthy/20241029_135503.jpg,train,cotton
+cotton/healthy/20241029_135507.jpg,train,cotton
+cotton/healthy/20241029_135521.jpg,train,cotton
+cotton/healthy/20241029_135524.jpg,train,cotton
+cotton/healthy/20241029_135526.jpg,train,cotton
+cotton/healthy/20241029_135541.jpg,test,cotton
+cotton/healthy/20241029_135546.jpg,train,cotton
+cotton/healthy/20241029_135557.jpg,train,cotton
+cotton/healthy/20241029_135601.jpg,train,cotton
+cotton/healthy/20241029_135614.jpg,train,cotton
+cotton/healthy/20241029_135617.jpg,train,cotton
+cotton/healthy/20241029_135622.jpg,test,cotton
+cotton/healthy/20241029_135624.jpg,train,cotton
+cotton/healthy/20241029_135627.jpg,val,cotton
+cotton/healthy/20241029_135630.jpg,train,cotton
+cotton/healthy/20241029_135637.jpg,train,cotton
+cotton/healthy/20241029_135641.jpg,train,cotton
+cotton/healthy/20241029_135645.jpg,test,cotton
+cotton/healthy/20241029_135700.jpg,val,cotton
+cotton/healthy/20241029_135705.jpg,test,cotton
+cotton/healthy/20241029_135708.jpg,train,cotton
+cotton/healthy/20241029_135721.jpg,train,cotton
+cotton/healthy/20241029_135724.jpg,train,cotton
+cotton/healthy/20241029_135728.jpg,train,cotton
+cotton/healthy/20241029_135758.jpg,test,cotton
+cotton/healthy/20241029_135803.jpg,train,cotton
+cotton/healthy/20241029_135807.jpg,train,cotton
+cotton/healthy/20241029_135832.jpg,test,cotton
+cotton/healthy/20241029_135837.jpg,train,cotton
+cotton/healthy/20241029_135844.jpg,train,cotton
+cotton/healthy/20241029_135922.jpg,train,cotton
+cotton/healthy/20241029_135930.jpg,train,cotton
+cotton/healthy/20241029_135935.jpg,train,cotton
+cotton/healthy/20241029_135942.jpg,train,cotton
+cotton/healthy/20241029_135946.jpg,train,cotton
+cotton/healthy/20241029_135951.jpg,test,cotton
+cotton/healthy/20241029_135955.jpg,val,cotton
+cotton/healthy/20241029_140004.jpg,val,cotton
+cotton/healthy/20241029_140008.jpg,test,cotton
+cotton/healthy/20241029_140018.jpg,train,cotton
+cotton/healthy/20241029_140034.jpg,test,cotton
+cotton/healthy/20241029_140037.jpg,val,cotton
+cotton/healthy/20241029_140106.jpg,val,cotton
+cotton/healthy/20241029_140112.jpg,train,cotton
+cotton/healthy/20241029_140117.jpg,train,cotton
+cotton/healthy/20241029_140155.jpg,train,cotton
+cotton/healthy/20241029_140158.jpg,train,cotton
+cotton/healthy/20241029_140203.jpg,train,cotton
+cotton/healthy/20241029_140207.jpg,val,cotton
+cotton/healthy/20241029_140212.jpg,test,cotton
+cotton/healthy/20241029_140216.jpg,test,cotton
+cotton/healthy/20241029_140230.jpg,train,cotton
+cotton/healthy/20241029_140239.jpg,train,cotton
+cotton/healthy/20241029_140247.jpg,train,cotton
+cotton/healthy/20241029_140254.jpg,train,cotton
+cotton/healthy/20241029_140301.jpg,test,cotton
+cotton/healthy/20241029_140309.jpg,train,cotton
+cotton/healthy/20241029_140316.jpg,train,cotton
+cotton/healthy/20241029_140354.jpg,train,cotton
+cotton/healthy/20241029_140359.jpg,train,cotton
+cotton/healthy/20241029_140403.jpg,train,cotton
+cotton/healthy/20241029_140405.jpg,test,cotton
+cotton/healthy/20241029_140417.jpg,train,cotton
+cotton/healthy/20241029_140425.jpg,train,cotton
+cotton/healthy/20241029_140428.jpg,train,cotton
+cotton/healthy/20241029_140432.jpg,val,cotton
+cotton/healthy/20241029_140436.jpg,val,cotton
+cotton/healthy/20241029_140442.jpg,train,cotton
+cotton/healthy/20241029_140446.jpg,test,cotton
+cotton/healthy/20241029_140452.jpg,test,cotton
+cotton/healthy/20241029_140455.jpg,train,cotton
+cotton/healthy/20241029_140519.jpg,train,cotton
+cotton/healthy/20241029_140526.jpg,test,cotton
+cotton/healthy/20241029_140530.jpg,test,cotton
+cotton/healthy/20241029_140534.jpg,train,cotton
+cotton/healthy/20241029_140539.jpg,test,cotton
+cotton/healthy/20241029_140557.jpg,test,cotton
+cotton/healthy/20241029_140607.jpg,train,cotton
+cotton/healthy/20241029_140614.jpg,train,cotton
+cotton/healthy/20241029_140618.jpg,train,cotton
+cotton/healthy/20241029_140627.jpg,train,cotton
+cotton/healthy/20241029_140643.jpg,test,cotton
+cotton/healthy/20241029_140708.jpg,val,cotton
+cotton/healthy/20241029_140715.jpg,test,cotton
+cotton/healthy/20241029_140720.jpg,test,cotton
+cotton/healthy/20241029_140901.jpg,test,cotton
+cotton/healthy/20241029_140906.jpg,train,cotton
+cotton/healthy/20241029_140910.jpg,train,cotton
+cotton/healthy/20241029_140915.jpg,test,cotton
+cotton/healthy/20241029_140918.jpg,test,cotton
+cotton/healthy/20241029_140924.jpg,train,cotton
+cotton/healthy/20241029_140933.jpg,train,cotton
+cotton/healthy/20241029_140937.jpg,test,cotton
+cotton/healthy/20241029_140940.jpg,train,cotton
+cotton/healthy/20241029_140944.jpg,train,cotton
+cotton/healthy/20241029_140952.jpg,train,cotton
+cotton/healthy/20241029_141001.jpg,val,cotton
+cotton/healthy/20241029_141004.jpg,train,cotton
+cotton/healthy/20241029_141009.jpg,train,cotton
+cotton/healthy/20241029_141014.jpg,train,cotton
+cotton/healthy/20241029_141018.jpg,train,cotton
+cotton/healthy/20241029_141027.jpg,val,cotton
+cotton/healthy/20241029_141104.jpg,train,cotton
+cotton/healthy/20241029_141107.jpg,train,cotton
+cotton/healthy/20241029_141110.jpg,train,cotton
+cotton/healthy/20241029_141115.jpg,train,cotton
+cotton/healthy/20241029_141124.jpg,train,cotton
+cotton/healthy/20241029_141126.jpg,train,cotton
+cotton/healthy/20241029_141130.jpg,train,cotton
+cotton/healthy/20241029_141135.jpg,train,cotton
+cotton/healthy/20241029_141138.jpg,train,cotton
+cotton/healthy/20241029_141142.jpg,test,cotton
+cotton/healthy/20241029_141203.jpg,train,cotton
+cotton/healthy/20241029_141206.jpg,train,cotton
+cotton/healthy/20241029_141210.jpg,train,cotton
+cotton/healthy/20241029_141213.jpg,train,cotton
+cotton/healthy/20241029_141217.jpg,train,cotton
+cotton/healthy/20241029_141220.jpg,test,cotton
+cotton/healthy/20241029_141237.jpg,val,cotton
+cotton/healthy/20241029_141242.jpg,train,cotton
+cotton/healthy/20241029_141249.jpg,test,cotton
+cotton/healthy/20241029_141310.jpg,train,cotton
+cotton/healthy/20241029_141316.jpg,train,cotton
+cotton/healthy/20241029_141344.jpg,train,cotton
+cotton/healthy/20241029_141348.jpg,val,cotton
+cotton/healthy/20241029_141401.jpg,train,cotton
+cotton/healthy/20241029_141404.jpg,test,cotton
+cotton/healthy/20241029_141438.jpg,train,cotton
+cotton/healthy/20241029_141447.jpg,val,cotton
+cotton/healthy/20241029_141450.jpg,val,cotton
+cotton/healthy/20241029_141504.jpg,train,cotton
+cotton/healthy/20241029_141512.jpg,train,cotton
+cotton/healthy/20241029_141517.jpg,test,cotton
+cotton/healthy/20241029_141539.jpg,train,cotton
+cotton/healthy/20241029_141542.jpg,train,cotton
+cotton/healthy/20241029_141553.jpg,train,cotton
+cotton/healthy/20241029_141600.jpg,train,cotton
+cotton/healthy/20241029_141605.jpg,test,cotton
+cotton/healthy/20241029_141620.jpg,train,cotton
+cotton/healthy/20241029_141634.jpg,train,cotton
+cotton/healthy/20241029_141647.jpg,train,cotton
+cotton/healthy/20241029_142045.jpg,train,cotton
+cotton/healthy/20241029_142053.jpg,test,cotton
+cotton/healthy/20241029_142057.jpg,test,cotton
+cotton/healthy/20241029_142102.jpg,train,cotton
+cotton/healthy/20241029_142128.jpg,val,cotton
+cotton/healthy/20241029_142132.jpg,test,cotton
+cotton/healthy/20241029_142135.jpg,test,cotton
+cotton/healthy/20241029_142154.jpg,test,cotton
+cotton/healthy/20241029_142204.jpg,train,cotton
+cotton/healthy/20241029_142209.jpg,train,cotton
+cotton/healthy/20241029_142221.jpg,train,cotton
+cotton/healthy/20241029_142236.jpg,train,cotton
+cotton/healthy/20241029_142241.jpg,val,cotton
+cotton/healthy/20241029_142244.jpg,train,cotton
+cotton/healthy/20241029_142248.jpg,train,cotton
+cotton/healthy/20241029_142251.jpg,train,cotton
+cotton/healthy/20241029_142255.jpg,test,cotton
+cotton/healthy/20241029_142259.jpg,train,cotton
+cotton/healthy/20241029_142302.jpg,test,cotton
+cotton/healthy/20241029_142306.jpg,train,cotton
+cotton/healthy/20241029_142310.jpg,train,cotton
+cotton/healthy/20241029_142320.jpg,train,cotton
+cotton/healthy/20241029_142330.jpg,test,cotton
+cotton/healthy/20241029_142338.jpg,train,cotton
+cotton/healthy/20241029_142349.jpg,train,cotton
+cotton/healthy/20241029_142353.jpg,train,cotton
+cotton/healthy/20241029_142355.jpg,test,cotton
+cotton/healthy/20241029_142401.jpg,train,cotton
+cotton/healthy/20241029_142433.jpg,test,cotton
+cotton/healthy/20241029_142442.jpg,train,cotton
+cotton/healthy/20241029_143724.jpg,test,cotton
+cotton/healthy/20241029_143729.jpg,train,cotton
+cotton/healthy/20241029_143739.jpg,train,cotton
+cotton/healthy/20241029_143743.jpg,train,cotton
+cotton/healthy/20241029_143750.jpg,train,cotton
+cotton/healthy/20241029_143751.jpg,train,cotton
+cotton/healthy/20241029_143756.jpg,test,cotton
+cotton/healthy/20241029_143800.jpg,val,cotton
+cotton/healthy/20241029_143806.jpg,train,cotton
+cotton/healthy/20241029_143810.jpg,val,cotton
+cotton/healthy/20241029_143816.jpg,train,cotton
+cotton/healthy/20241029_143824.jpg,train,cotton
+cotton/healthy/20241029_143844.jpg,test,cotton
+cotton/healthy/20241029_143849.jpg,test,cotton
+cotton/healthy/20241029_143900.jpg,test,cotton
+cotton/healthy/20241029_143904.jpg,train,cotton
+cotton/healthy/20241029_143914.jpg,val,cotton
+cotton/healthy/20241029_143925.jpg,train,cotton
+cotton/healthy/20241029_143933.jpg,test,cotton
+cotton/healthy/20241029_143940.jpg,train,cotton
+cotton/healthy/20241029_143949.jpg,train,cotton
+cotton/healthy/20241029_143956.jpg,train,cotton
+cotton/healthy/20241029_144000.jpg,train,cotton
+cotton/healthy/20241029_144018.jpg,train,cotton
+cotton/healthy/20241029_144023.jpg,val,cotton
+cotton/healthy/20241029_144026.jpg,train,cotton
+cotton/healthy/20241029_144033.jpg,train,cotton
+cotton/healthy/20241029_144037.jpg,train,cotton
+cotton/healthy/20241029_144044.jpg,train,cotton
+cotton/healthy/20241029_144108.jpg,train,cotton
+cotton/healthy/20241029_144112.jpg,train,cotton
+cotton/healthy/20241029_144116.jpg,train,cotton
+cotton/healthy/20241029_144122.jpg,train,cotton
+cotton/healthy/20241029_144134.jpg,test,cotton
+cotton/healthy/20241029_144138.jpg,train,cotton
+cotton/healthy/20241029_144142.jpg,train,cotton
+cotton/healthy/20241029_144149.jpg,train,cotton
+cotton/healthy/20241029_144153.jpg,train,cotton
+cotton/healthy/20241029_144204.jpg,train,cotton
+cotton/healthy/20241029_144225.jpg,train,cotton
+cotton/healthy/20241029_145234.jpg,train,cotton
+cotton/healthy/20241029_145237.jpg,train,cotton
+cotton/healthy/20241029_145247.jpg,train,cotton
+cotton/healthy/20241029_145251.jpg,test,cotton
+cotton/healthy/20241029_145255.jpg,train,cotton
+cotton/healthy/20241029_145258.jpg,test,cotton
+cotton/healthy/20241029_145302.jpg,train,cotton
+cotton/healthy/20241029_145313.jpg,val,cotton
+cotton/healthy/20241029_145319.jpg,test,cotton
+cotton/healthy/20241029_145326.jpg,train,cotton
+cotton/healthy/20241029_145331.jpg,train,cotton
+cotton/healthy/20241029_145339.jpg,train,cotton
+cotton/healthy/20241029_145343.jpg,train,cotton
+cotton/healthy/20241029_145348.jpg,train,cotton
+cotton/healthy/20241029_145359.jpg,val,cotton
+cotton/healthy/20241029_145403.jpg,train,cotton
+cotton/healthy/20241029_145409.jpg,test,cotton
+cotton/healthy/20241029_145413.jpg,train,cotton
+cotton/healthy/20241029_145416.jpg,train,cotton
+cotton/healthy/20241029_145420.jpg,test,cotton
+cotton/healthy/20241029_145425.jpg,train,cotton
+cotton/healthy/20241029_145430.jpg,train,cotton
+cotton/healthy/20241029_145439.jpg,train,cotton
+cotton/healthy/20241029_145444.jpg,train,cotton
+cotton/healthy/20241029_145445.jpg,train,cotton
+cotton/healthy/20241029_145448.jpg,train,cotton
+cotton/healthy/20241029_145454.jpg,train,cotton
+cotton/healthy/20241029_145500.jpg,test,cotton
+cotton/healthy/20241029_145504.jpg,train,cotton
+cotton/healthy/20241029_145507.jpg,test,cotton
+cotton/healthy/20241029_145510.jpg,test,cotton
+cotton/healthy/20241029_145513.jpg,train,cotton
+cotton/healthy/20241029_145516.jpg,train,cotton
+cotton/healthy/20241029_145523.jpg,train,cotton
+cotton/healthy/20241029_145526.jpg,train,cotton
+cotton/healthy/20241029_145534.jpg,train,cotton
+cotton/healthy/20241029_145535.jpg,train,cotton
+cotton/healthy/20241029_145539.jpg,val,cotton
+cotton/healthy/20241029_145546.jpg,train,cotton
+cotton/healthy/20241029_145554.jpg,val,cotton
+cotton/healthy/20241029_145557.jpg,test,cotton
+cotton/healthy/20241029_145605.jpg,train,cotton
+cotton/healthy/20241029_145608.jpg,train,cotton
+cotton/healthy/20241029_145614.jpg,test,cotton
+cotton/healthy/20241029_145621.jpg,train,cotton
+cotton/healthy/20241029_145628.jpg,train,cotton
+cotton/healthy/20241029_145634.jpg,train,cotton
+cotton/healthy/20241029_145637.jpg,test,cotton
+cotton/healthy/20241029_145641.jpg,test,cotton
+cotton/healthy/20241029_145658.jpg,train,cotton
+cotton/healthy/20241029_145701.jpg,train,cotton
+cotton/healthy/20241029_145705.jpg,train,cotton
+cotton/healthy/20241029_145711.jpg,train,cotton
+cotton/healthy/20241029_145713.jpg,train,cotton
+cotton/healthy/20241029_145716.jpg,train,cotton
+cotton/healthy/20241029_145718.jpg,test,cotton
+cotton/healthy/20241029_145720.jpg,test,cotton
+cotton/healthy/20241029_145726.jpg,train,cotton
+cotton/healthy/20241029_145732.jpg,train,cotton
+cotton/healthy/20241029_145735.jpg,val,cotton
+cotton/healthy/20241029_145738.jpg,train,cotton
+cotton/healthy/20241029_145743.jpg,train,cotton
+cotton/healthy/20241029_145746.jpg,train,cotton
+cotton/healthy/20241029_145754.jpg,test,cotton
+cotton/healthy/20241029_145757.jpg,train,cotton
+cotton/healthy/20241029_145800.jpg,val,cotton
+cotton/healthy/20241029_145802.jpg,train,cotton
+cotton/healthy/20241029_145804.jpg,train,cotton
+cotton/healthy/20241029_145807.jpg,train,cotton
+cotton/healthy/20241029_145810.jpg,train,cotton
+cotton/healthy/20241029_145813.jpg,train,cotton
+cotton/healthy/20241029_145815.jpg,train,cotton
+cotton/healthy/20241029_145819.jpg,train,cotton
+cotton/healthy/20241029_145822.jpg,train,cotton
+cotton/healthy/20241029_145828.jpg,train,cotton
+cotton/healthy/20241029_145832.jpg,train,cotton
+cotton/healthy/20241029_145835.jpg,train,cotton
+cotton/healthy/20241029_145840.jpg,train,cotton
+cotton/healthy/20241029_145843.jpg,train,cotton
+cotton/healthy/20241029_145851.jpg,train,cotton
+cotton/healthy/20241029_145853.jpg,train,cotton
+cotton/healthy/20241029_145858.jpg,train,cotton
+cotton/healthy/20241029_145902.jpg,test,cotton
+cotton/healthy/20241029_145906.jpg,val,cotton
+cotton/healthy/20241029_145911.jpg,train,cotton
+cotton/healthy/20241029_145957.jpg,train,cotton
+cotton/healthy/20241029_150002.jpg,train,cotton
+cotton/healthy/20241029_150007.jpg,train,cotton
+cotton/healthy/20241029_150010.jpg,train,cotton
+cotton/healthy/20241029_150013.jpg,train,cotton
+cotton/healthy/20241029_150015.jpg,val,cotton
+cotton/healthy/20241029_150023.jpg,test,cotton
+cotton/healthy/20241029_150025.jpg,train,cotton
+cotton/healthy/20241029_150031.jpg,test,cotton
+cotton/healthy/20241029_150035.jpg,train,cotton
+cotton/healthy/20241029_150042.jpg,train,cotton
+cotton/healthy/20241029_150046.jpg,test,cotton
+cotton/healthy/20241029_150049.jpg,train,cotton
+cotton/healthy/20241029_150053.jpg,train,cotton
+cotton/healthy/20241029_150122.jpg,val,cotton
+cotton/healthy/20241029_150125.jpg,test,cotton
+cotton/healthy/20241029_150135.jpg,test,cotton
+cotton/healthy/20241029_150138.jpg,train,cotton
+cotton/healthy/20241029_150144.jpg,test,cotton
+cotton/healthy/20241029_150147.jpg,train,cotton
+cotton/healthy/20241029_150156.jpg,train,cotton
+cotton/healthy/20241029_150205.jpg,train,cotton
+cotton/healthy/20241029_150208.jpg,train,cotton
+cotton/healthy/20241029_150212.jpg,train,cotton
+cotton/healthy/20241029_150215.jpg,train,cotton
+cotton/healthy/20241029_150218.jpg,val,cotton
+cotton/healthy/20241029_150221.jpg,test,cotton
+cotton/healthy/20241029_150228.jpg,val,cotton
+cotton/healthy/20241029_150240.jpg,train,cotton
+cotton/healthy/20241029_150250.jpg,val,cotton
+cotton/healthy/20241029_150252.jpg,test,cotton
+cotton/healthy/20241029_150255.jpg,train,cotton
+cotton/healthy/20241029_150258.jpg,train,cotton
+cotton/healthy/20241029_150301.jpg,train,cotton
+cotton/healthy/20241029_150303.jpg,train,cotton
+cotton/healthy/20241029_150307.jpg,val,cotton
+cotton/healthy/20241029_150315.jpg,train,cotton
+cotton/healthy/20241029_150317.jpg,train,cotton
+cotton/healthy/20241029_150320.jpg,train,cotton
+cotton/healthy/20241029_150323.jpg,train,cotton
+cotton/healthy/20241029_150328.jpg,train,cotton
+cotton/healthy/20241029_150331.jpg,train,cotton
+cotton/healthy/20241029_150335.jpg,train,cotton
+cotton/healthy/20241029_150337.jpg,train,cotton
+cotton/healthy/20241029_150402.jpg,train,cotton
+cotton/healthy/20241029_150405.jpg,val,cotton
+cotton/healthy/20241029_150408.jpg,val,cotton
+cotton/healthy/20241029_150411.jpg,test,cotton
+cotton/healthy/20241029_150413.jpg,train,cotton
+cotton/healthy/20241029_150417.jpg,test,cotton
+cotton/healthy/20241029_150420.jpg,train,cotton
+cotton/healthy/20241029_150422.jpg,train,cotton
+cotton/healthy/20241029_150426.jpg,train,cotton
+cotton/healthy/20241029_150428.jpg,train,cotton
+cotton/healthy/20241029_150434.jpg,train,cotton
+cotton/healthy/20241029_150437.jpg,train,cotton
+cotton/healthy/20241029_150442.jpg,val,cotton
+cotton/healthy/20241029_150446.jpg,test,cotton
+cotton/healthy/20241029_150453.jpg,train,cotton
+cotton/healthy/20241029_150457.jpg,test,cotton
+cotton/healthy/20241029_150504.jpg,train,cotton
+cotton/healthy/20241029_150527.jpg,train,cotton
+cotton/healthy/20241029_150534.jpg,train,cotton
+cotton/healthy/20241029_150544.jpg,train,cotton
+cotton/healthy/20241029_150553.jpg,train,cotton
+cotton/healthy/20241029_150555.jpg,test,cotton
+cotton/healthy/20241029_150607.jpg,test,cotton
+cotton/healthy/20241029_150611.jpg,train,cotton
+cotton/healthy/20241029_150613.jpg,train,cotton
+cotton/healthy/20241029_150616.jpg,train,cotton
+cotton/healthy/20241029_150619.jpg,train,cotton
+cotton/healthy/20241029_150621.jpg,train,cotton
+cotton/healthy/20241029_150627.jpg,val,cotton
+cotton/healthy/20241029_150631.jpg,train,cotton
+cotton/healthy/20241029_150636.jpg,train,cotton
+cotton/healthy/20241029_150643.jpg,train,cotton
+cotton/healthy/20241029_150646.jpg,train,cotton
+cotton/healthy/20241029_150650.jpg,train,cotton
+cotton/healthy/20241029_150653.jpg,train,cotton
+cotton/healthy/20241029_150657.jpg,train,cotton
+cotton/healthy/20241029_150701.jpg,train,cotton
+cotton/healthy/20241029_150704.jpg,train,cotton
+cotton/healthy/20241029_150716.jpg,test,cotton
+cotton/healthy/20241029_150719.jpg,train,cotton
+cotton/healthy/20241029_150723.jpg,train,cotton
+cotton/healthy/20241029_150727.jpg,train,cotton
+cotton/healthy/20241029_150730.jpg,train,cotton
+cotton/healthy/20241029_150734.jpg,train,cotton
+cotton/healthy/20241029_150738.jpg,train,cotton
+cotton/healthy/20241029_150740.jpg,train,cotton
+cotton/healthy/20241029_150744.jpg,train,cotton
+cotton/healthy/20241029_150747.jpg,train,cotton
+cotton/healthy/20241029_150749.jpg,train,cotton
+cotton/healthy/20241029_150753.jpg,test,cotton
+cotton/healthy/20241029_150755.jpg,train,cotton
+cotton/healthy/20241029_150801.jpg,train,cotton
+cotton/healthy/20241029_150807.jpg,train,cotton
+cotton/healthy/20241029_150813.jpg,train,cotton
+cotton/healthy/20241029_150828.jpg,train,cotton
+cotton/healthy/20241029_150832.jpg,test,cotton
+cotton/healthy/20241029_150838.jpg,test,cotton
+cotton/healthy/20241029_150842.jpg,train,cotton
+cotton/healthy/20241029_150845.jpg,train,cotton
+cotton/healthy/20241029_150849.jpg,train,cotton
+cotton/healthy/20241029_150923.jpg,test,cotton
+cotton/healthy/20241029_150926.jpg,train,cotton
+cotton/healthy/20241029_150929.jpg,train,cotton
+cotton/healthy/20241029_150932.jpg,test,cotton
+cotton/healthy/20241029_150935.jpg,train,cotton
+cotton/healthy/20241029_150939.jpg,test,cotton
+cotton/healthy/20241029_150942.jpg,test,cotton
+cotton/healthy/20241029_150951.jpg,test,cotton
+cotton/healthy/20241029_150958.jpg,train,cotton
+cotton/healthy/20241029_151000.jpg,train,cotton
+cotton/healthy/20241029_151006.jpg,train,cotton
+cotton/healthy/20241029_151012.jpg,train,cotton
+cotton/healthy/20241029_151015.jpg,train,cotton
+cotton/healthy/20241029_151019.jpg,train,cotton
+cotton/healthy/20241029_151022.jpg,train,cotton
+cotton/healthy/20241029_151025.jpg,train,cotton
+cotton/healthy/20241029_151028.jpg,train,cotton
+cotton/healthy/20241029_151033.jpg,train,cotton
+cotton/healthy/20241029_151037.jpg,train,cotton
+cotton/healthy/20241029_151040.jpg,test,cotton
+cotton/healthy/20241029_151042.jpg,val,cotton
+cotton/healthy/20241029_151046.jpg,train,cotton
+cotton/healthy/20241029_151050.jpg,test,cotton
+cotton/healthy/20241029_151052.jpg,test,cotton
+cotton/healthy/20241029_151057.jpg,train,cotton
+cotton/healthy/20241029_151100.jpg,train,cotton
+cotton/healthy/20241029_151104.jpg,test,cotton
+cotton/healthy/20241029_151110.jpg,train,cotton
+cotton/healthy/20241029_151438.jpg,train,cotton
+cotton/healthy/20241029_151441.jpg,test,cotton
+cotton/healthy/20241029_151444.jpg,train,cotton
+cotton/healthy/20241029_151446.jpg,train,cotton
+cotton/healthy/20241029_151448.jpg,train,cotton
+cotton/healthy/20241029_151452.jpg,train,cotton
+cotton/healthy/20241029_151456.jpg,train,cotton
+cotton/healthy/20241029_151459.jpg,train,cotton
+cotton/healthy/20241029_151502.jpg,train,cotton
+cotton/healthy/20241029_151505.jpg,train,cotton
+cotton/healthy/20241029_151509.jpg,val,cotton
+cotton/healthy/20241029_151513.jpg,train,cotton
+cotton/healthy/20241029_151516.jpg,train,cotton
+cotton/healthy/20241029_151521.jpg,train,cotton
+cotton/healthy/20241029_151523.jpg,test,cotton
+cotton/healthy/20241029_151529.jpg,train,cotton
+cotton/healthy/20241029_151534.jpg,train,cotton
+cotton/healthy/20241029_151536.jpg,train,cotton
+cotton/healthy/20241029_151541.jpg,train,cotton
+cotton/healthy/20241029_151544.jpg,train,cotton
+cotton/healthy/20241029_151546.jpg,train,cotton
+cotton/healthy/20241029_151552.jpg,train,cotton
+cotton/healthy/20241029_151600.jpg,train,cotton
+cotton/healthy/20241029_151602.jpg,train,cotton
+cotton/healthy/20241029_151604.jpg,test,cotton
+cotton/healthy/20241029_151607.jpg,train,cotton
+cotton/healthy/20241029_151610.jpg,train,cotton
+cotton/healthy/20241029_151629.jpg,train,cotton
+cotton/healthy/20241029_151632.jpg,test,cotton
+cotton/healthy/20241029_151635.jpg,test,cotton
+cotton/healthy/20241029_151641.jpg,train,cotton
+cotton/healthy/20241029_151643.jpg,train,cotton
+cotton/healthy/20241029_151646.jpg,test,cotton
+cotton/healthy/20241029_151718.jpg,train,cotton
+cotton/healthy/20241029_151721.jpg,val,cotton
+cotton/healthy/20241029_151723.jpg,val,cotton
+cotton/healthy/20241029_151727.jpg,test,cotton
+cotton/healthy/20241029_151730.jpg,train,cotton
+cotton/healthy/20241029_151734.jpg,test,cotton
+cotton/healthy/20241029_151739.jpg,train,cotton
+cotton/healthy/20241029_151743.jpg,test,cotton
+cotton/healthy/20241029_151748.jpg,train,cotton
+cotton/healthy/20241029_151751.jpg,train,cotton
+cotton/healthy/20241029_151754.jpg,train,cotton
+cotton/healthy/20241029_151758.jpg,train,cotton
+cotton/healthy/20241029_151800.jpg,train,cotton
+cotton/healthy/20241029_151803.jpg,train,cotton
+cotton/healthy/20241029_151805.jpg,test,cotton
+cotton/healthy/20241029_151808.jpg,train,cotton
+cotton/healthy/20241029_151812.jpg,train,cotton
+cotton/healthy/20241029_151815.jpg,train,cotton
+cotton/healthy/20241029_151818.jpg,train,cotton
+cotton/healthy/20241029_151825.jpg,val,cotton
+cotton/healthy/20241029_151829.jpg,test,cotton
+cotton/healthy/20241029_151838.jpg,train,cotton
+cotton/healthy/20241029_151839.jpg,train,cotton
+cotton/healthy/20241029_151842.jpg,train,cotton
+cotton/healthy/20241029_151847.jpg,train,cotton
+cotton/healthy/20241029_151854.jpg,train,cotton
+cotton/healthy/20241029_151856.jpg,val,cotton
+cotton/healthy/20241029_151859.jpg,train,cotton
+cotton/healthy/20241029_151902.jpg,train,cotton
+cotton/healthy/20241029_151905.jpg,train,cotton
+cotton/healthy/20241029_151907.jpg,test,cotton
+cotton/healthy/20241029_151912.jpg,train,cotton
+cotton/healthy/20241029_152022.jpg,train,cotton
+cotton/healthy/20241029_152041.jpg,val,cotton
+cotton/healthy/20241029_152045.jpg,train,cotton
+cotton/healthy/20241029_152049.jpg,train,cotton
+cotton/healthy/20241029_152053.jpg,val,cotton
+cotton/healthy/20241029_152055.jpg,train,cotton
+cotton/healthy/20241029_152057.jpg,train,cotton
+cotton/healthy/20241029_152100.jpg,train,cotton
+cotton/healthy/20241029_152106.jpg,test,cotton
+cotton/healthy/20241029_152113.jpg,train,cotton
+cotton/healthy/20241029_152120.jpg,train,cotton
+cotton/healthy/20241029_152124.jpg,test,cotton
+cotton/healthy/20241029_152128.jpg,test,cotton
+cotton/healthy/20241029_152132.jpg,train,cotton
+cotton/healthy/20241029_152139.jpg,train,cotton
+cotton/healthy/20241029_152143.jpg,train,cotton
+cotton/healthy/20241029_152158.jpg,train,cotton
+cotton/healthy/20241029_152201.jpg,train,cotton
+cotton/healthy/20241029_152204.jpg,train,cotton
+cotton/healthy/20241029_152207.jpg,val,cotton
+cotton/healthy/20241029_152210.jpg,train,cotton
+cotton/healthy/20241029_152214.jpg,val,cotton
+cotton/healthy/20241029_152216.jpg,train,cotton
+cotton/healthy/20241029_152220.jpg,train,cotton
+cotton/healthy/20241029_152222.jpg,train,cotton
+cotton/healthy/20241029_152226.jpg,train,cotton
+cotton/healthy/20241029_152237.jpg,train,cotton
+cotton/healthy/20241029_152240.jpg,train,cotton
+cotton/healthy/20241029_152244.jpg,train,cotton
+cotton/healthy/20241029_152246.jpg,train,cotton
+cotton/healthy/20241029_152249.jpg,train,cotton
+cotton/healthy/20241029_152253.jpg,train,cotton
+cotton/healthy/20241029_152255.jpg,train,cotton
+cotton/healthy/20241029_152258.jpg,train,cotton
+cotton/healthy/20241029_152301.jpg,train,cotton
+cotton/healthy/20241029_152303.jpg,test,cotton
+cotton/healthy/20241029_152307.jpg,train,cotton
+cotton/healthy/20241029_152311.jpg,train,cotton
+cotton/healthy/20241029_152316.jpg,train,cotton
+cotton/healthy/20241029_152324.jpg,train,cotton
+cotton/healthy/20241029_152326.jpg,train,cotton
+cotton/healthy/20241029_152329.jpg,train,cotton
+cotton/healthy/20241029_152332.jpg,test,cotton
+cotton/healthy/20241029_152337.jpg,train,cotton
+cotton/healthy/20241029_152413.jpg,val,cotton
+cotton/healthy/20241029_152419.jpg,test,cotton
+cotton/healthy/20241029_152421.jpg,train,cotton
+cotton/healthy/20241029_152426.jpg,train,cotton
+cotton/healthy/20241029_152432.jpg,train,cotton
+cotton/healthy/20241029_152435.jpg,train,cotton
+cotton/healthy/20241029_152444.jpg,train,cotton
+cotton/healthy/20241029_152447.jpg,train,cotton
+cotton/healthy/20241029_152450.jpg,test,cotton
+cotton/healthy/20241029_152453.jpg,test,cotton
+cotton/healthy/20241029_152502.jpg,train,cotton
+cotton/healthy/20241029_152506.jpg,test,cotton
+cotton/healthy/20241029_152510.jpg,test,cotton
+cotton/healthy/20241029_152513.jpg,train,cotton
+cotton/healthy/20241029_152516.jpg,train,cotton
+cotton/healthy/20241029_152521.jpg,train,cotton
+cotton/healthy/20241029_152524.jpg,test,cotton
+cotton/healthy/20241029_152529.jpg,train,cotton
+cotton/healthy/20241029_152535.jpg,val,cotton
+cotton/healthy/20241029_152541.jpg,train,cotton
+cotton/healthy/20241029_152545.jpg,train,cotton
+cotton/healthy/20241029_152549.jpg,train,cotton
+cotton/healthy/20241029_152553.jpg,train,cotton
+cotton/healthy/20241029_152557.jpg,train,cotton
+cotton/healthy/20241029_152602.jpg,train,cotton
+cotton/healthy/20241029_152606.jpg,train,cotton
+cotton/healthy/20241029_152608.jpg,train,cotton
+cotton/healthy/20241029_152613.jpg,val,cotton
+cotton/healthy/20241029_152617.jpg,train,cotton
+cotton/healthy/20241029_152619.jpg,test,cotton
+cotton/healthy/20241029_152622.jpg,test,cotton
+cotton/healthy/20241029_152625.jpg,train,cotton
+cotton/healthy/20241029_152631.jpg,test,cotton
+cotton/healthy/20241029_152638.jpg,train,cotton
+cotton/healthy/20241029_152641.jpg,train,cotton
+cotton/healthy/20241029_152650.jpg,test,cotton
+cotton/healthy/20241029_152654.jpg,train,cotton
+cotton/healthy/20241029_152744.jpg,test,cotton
+cotton/healthy/20241029_152747.jpg,train,cotton
+cotton/healthy/20241029_152750.jpg,train,cotton
+cotton/healthy/20241029_152752.jpg,train,cotton
+cotton/healthy/20241029_152755.jpg,train,cotton
+cotton/healthy/20241029_152759.jpg,train,cotton
+cotton/healthy/20241029_152803.jpg,train,cotton
+cotton/healthy/20241029_152805.jpg,train,cotton
+cotton/healthy/20241029_152808.jpg,test,cotton
+cotton/healthy/20241029_152814.jpg,train,cotton
+cotton/healthy/20241029_152817.jpg,train,cotton
+cotton/healthy/20241029_152822.jpg,train,cotton
+cotton/healthy/20241029_152829.jpg,train,cotton
+cotton/healthy/20241029_152835.jpg,test,cotton
+cotton/healthy/20241029_152841.jpg,train,cotton
+cotton/healthy/20241029_152843.jpg,train,cotton
+cotton/healthy/20241029_152848.jpg,train,cotton
+cotton/healthy/20241029_152853.jpg,test,cotton
+cotton/healthy/20241029_152856.jpg,train,cotton
+cotton/healthy/20241029_152859.jpg,test,cotton
+cotton/healthy/20241029_152905.jpg,train,cotton
+cotton/healthy/20241029_152908.jpg,val,cotton
+cotton/healthy/20241029_152954.jpg,train,cotton
+cotton/healthy/20241029_152956.jpg,train,cotton
+cotton/healthy/20241029_152958.jpg,val,cotton
+cotton/healthy/20241029_153001.jpg,test,cotton
+cotton/healthy/20241029_153005.jpg,train,cotton
+cotton/healthy/20241029_153014.jpg,val,cotton
+cotton/healthy/20241029_153016.jpg,train,cotton
+cotton/healthy/20241029_153020.jpg,train,cotton
+cotton/healthy/20241029_153024.jpg,train,cotton
+cotton/healthy/20241029_153031.jpg,train,cotton
+cotton/healthy/20241029_153039.jpg,train,cotton
+cotton/healthy/20241029_153042.jpg,val,cotton
+cotton/healthy/20241029_153044.jpg,train,cotton
+cotton/healthy/20241029_153047.jpg,train,cotton
+cotton/healthy/20241029_153049.jpg,val,cotton
+cotton/healthy/20241029_153107.jpg,train,cotton
+cotton/healthy/20241029_153109.jpg,train,cotton
+cotton/healthy/20241029_153113.jpg,test,cotton
+cotton/healthy/20241029_153116.jpg,train,cotton
+cotton/healthy/20241029_153127.jpg,val,cotton
+cotton/healthy/20241029_153130.jpg,train,cotton
+cotton/healthy/20241029_153134.jpg,train,cotton
+cotton/healthy/20241029_153136.jpg,train,cotton
+cotton/healthy/20241029_153139.jpg,val,cotton
+cotton/healthy/20241029_153143.jpg,train,cotton
+cotton/healthy/20241029_153157.jpg,train,cotton
+cotton/healthy/20241029_153208.jpg,train,cotton
+cotton/healthy/20241029_153236.jpg,val,cotton
+cotton/healthy/20241029_153240.jpg,train,cotton
+cotton/healthy/20241029_153242.jpg,test,cotton
+cotton/healthy/20241029_153246.jpg,train,cotton
+cotton/healthy/20241029_153250.jpg,train,cotton
+cotton/healthy/20241029_153253.jpg,train,cotton
+cotton/healthy/20241029_153306.jpg,train,cotton
+cotton/healthy/20241029_153310.jpg,val,cotton
+cotton/healthy/20241029_153313.jpg,val,cotton
+cotton/healthy/20241029_153316.jpg,train,cotton
+cotton/healthy/20241029_153321.jpg,train,cotton
+cotton/healthy/20241029_153326.jpg,test,cotton
+cotton/healthy/20241029_153329.jpg,test,cotton
+cotton/healthy/20241029_153332.jpg,train,cotton
+cotton/healthy/20241029_153335.jpg,val,cotton
+cotton/healthy/20241029_153339.jpg,val,cotton
+cotton/healthy/20241029_153342.jpg,test,cotton
+cotton/healthy/20241029_153346.jpg,train,cotton
+cotton/healthy/20241029_153349.jpg,train,cotton
+cotton/healthy/20241029_153354.jpg,val,cotton
+cotton/healthy/20241029_153357.jpg,train,cotton
+cotton/healthy/20241029_153406.jpg,train,cotton
+cotton/healthy/20241029_153409.jpg,train,cotton
+cotton/healthy/20241029_153413.jpg,train,cotton
+cotton/healthy/20241029_153416.jpg,train,cotton
+cotton/healthy/20241029_153420.jpg,train,cotton
+cotton/healthy/20241029_153423.jpg,train,cotton
+cotton/healthy/20241029_153429.jpg,test,cotton
+cotton/healthy/20241029_153439.jpg,val,cotton
+cotton/healthy/20241029_153451.jpg,train,cotton
+cotton/healthy/20241029_153454.jpg,val,cotton
+cotton/healthy/20241029_153459.jpg,train,cotton
+cotton/healthy/20241029_153502.jpg,test,cotton
+cotton/healthy/20241029_153540.jpg,train,cotton
+cotton/healthy/20241029_153543.jpg,train,cotton
+cotton/healthy/20241029_153546.jpg,train,cotton
+cotton/healthy/20241029_153549.jpg,train,cotton
+cotton/healthy/20241029_153554.jpg,test,cotton
+cotton/healthy/20241029_153557.jpg,train,cotton
+cotton/healthy/20241029_153603.jpg,train,cotton
+cotton/healthy/20241029_153607.jpg,train,cotton
+cotton/healthy/20241029_153614.jpg,val,cotton
+cotton/healthy/20241029_153621.jpg,test,cotton
+cotton/healthy/20241029_153626.jpg,test,cotton
+cotton/healthy/20241029_153635.jpg,test,cotton
+cotton/healthy/20241029_153640.jpg,train,cotton
+cotton/healthy/20241029_153644.jpg,train,cotton
+cotton/healthy/20241029_153647.jpg,test,cotton
+cotton/healthy/20241029_153652.jpg,test,cotton
+cotton/healthy/20241029_153655.jpg,train,cotton
+cotton/healthy/20241029_153658.jpg,train,cotton
+cotton/healthy/20241029_153702.jpg,train,cotton
+cotton/healthy/20241029_153707.jpg,test,cotton
+cotton/healthy/20241029_153711.jpg,train,cotton
+cotton/healthy/20241029_153716.jpg,test,cotton
+cotton/healthy/20241029_153721.jpg,test,cotton
+cotton/healthy/20241029_153724.jpg,train,cotton
+cotton/healthy/20241029_153750.jpg,train,cotton
+cotton/healthy/20241029_153754.jpg,train,cotton
+cotton/healthy/20241029_153802.jpg,train,cotton
+cotton/healthy/20241029_153805.jpg,train,cotton
+cotton/healthy/20241029_153809.jpg,train,cotton
+cotton/healthy/20241029_153812.jpg,train,cotton
+cotton/healthy/20241029_153816.jpg,train,cotton
+cotton/healthy/20241029_153820.jpg,test,cotton
+cotton/healthy/20241029_153828.jpg,val,cotton
+cotton/healthy/20241029_153834.jpg,train,cotton
+cotton/healthy/20241029_153838.jpg,test,cotton
+cotton/healthy/20241029_153843.jpg,train,cotton
+cotton/healthy/20241029_153846.jpg,val,cotton
+cotton/healthy/20241029_153852.jpg,train,cotton
+cotton/healthy/20241029_153855.jpg,train,cotton
+cotton/healthy/20241029_153859.jpg,train,cotton
+cotton/healthy/20241029_153906.jpg,test,cotton
+cotton/healthy/20241029_153909.jpg,train,cotton
+cotton/healthy/20241029_153926.jpg,train,cotton
+cotton/healthy/20241029_153936.jpg,test,cotton
+cotton/healthy/20241029_153939.jpg,test,cotton
+cotton/healthy/20241029_153942.jpg,val,cotton
+cotton/healthy/20241029_153950.jpg,train,cotton
+cotton/healthy/20241029_153953.jpg,val,cotton
+cotton/healthy/20241029_153956.jpg,train,cotton
+cotton/healthy/20241029_153959.jpg,train,cotton
+cotton/healthy/20241029_154002.jpg,train,cotton
+cotton/healthy/20241029_154007.jpg,train,cotton
+cotton/healthy/20241029_154011.jpg,train,cotton
+cotton/healthy/20241029_154013.jpg,test,cotton
+cotton/healthy/20241029_154018.jpg,train,cotton
+cotton/healthy/20241029_154022.jpg,test,cotton
+cotton/healthy/20241029_154029.jpg,val,cotton
+cotton/healthy/20241029_154032.jpg,test,cotton
+cotton/healthy/20241029_154035.jpg,train,cotton
+cotton/healthy/20241029_154038.jpg,train,cotton
+cotton/healthy/20241029_154043.jpg,test,cotton
+cotton/bacterial blight/critical/20241029_132819.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_132849.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_132936.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_133022.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_133024.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_133523.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_133707.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_134031.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_134036.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_134317.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_134321.jpg,val,cotton
+cotton/bacterial blight/critical/20241029_134455.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_135255.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_135305.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_141431.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_141453.jpg,val,cotton
+cotton/bacterial blight/critical/20241029_141610.jpg,test,cotton
+cotton/bacterial blight/critical/20241029_141709.jpg,train,cotton
+cotton/bacterial blight/critical/20241029_141731.jpg,val,cotton
+cotton/bacterial blight/mild/20241029_132831.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_132905.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_132950.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_133935.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_134045.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_134051.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_134254.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_134411.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_134422.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_134428.jpg,val,cotton
+cotton/bacterial blight/mild/20241029_135028.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_135045.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135104.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_135115.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135248.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_135444.jpg,val,cotton
+cotton/bacterial blight/mild/20241029_135445.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135535.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135655.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135732.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135735.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135753.jpg,val,cotton
+cotton/bacterial blight/mild/20241029_135812.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_135821.jpg,val,cotton
+cotton/bacterial blight/mild/20241029_135827.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_135841.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_135906.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135910.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_135920.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140042.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140103.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140132.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140151.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140235.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140331.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140334.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140517.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140552.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140601.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140702.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_140929.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_141230.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_141234.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_141307.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_141358.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_144057.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_144215.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_150548.jpg,test,cotton
+cotton/bacterial blight/mild/20241029_152146.jpg,train,cotton
+cotton/bacterial blight/mild/20241029_152820.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_132352.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_132403.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_132600.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_132840.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_133035.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_133041.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_133048.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_133454.jpg,val,cotton
+cotton/bacterial blight/moderate/20241029_133500.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_133609.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_133918.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_133926.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_133931.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_134236.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_134249.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_134340.jpg,val,cotton
+cotton/bacterial blight/moderate/20241029_134346.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_134405.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_134446.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_134450.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_135055.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_135109.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_135125.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_135141.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_135218.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_135236.jpg,val,cotton
+cotton/bacterial blight/moderate/20241029_135241.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_135553.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_135817.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_135916.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_140148.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_140338.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_140342.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_140347.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_140413.jpg,val,cotton
+cotton/bacterial blight/moderate/20241029_140547.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_140635.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_140639.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_140648.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_140651.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141200.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141324.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_141333.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141406.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141457.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141534.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141614.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141702.jpg,train,cotton
+cotton/bacterial blight/moderate/20241029_141721.jpg,test,cotton
+cotton/bacterial blight/moderate/20241029_142327.jpg,val,cotton
+cotton/curl virus/critical/cotton-leaf-curl-virus-cotton-1595427323.jpg,train,cotton
+cotton/curl virus/critical/curl14.jpg,train,cotton
+cotton/curl virus/critical/curl251.jpg,train,cotton
+cotton/curl virus/critical/curl327.jpg,train,cotton
+cotton/curl virus/critical/curl329.jpg,test,cotton
+cotton/curl virus/critical/curl332.jpg,test,cotton
+cotton/curl virus/critical/curl359.jpg,test,cotton
+cotton/curl virus/critical/curl360.jpg,train,cotton
+cotton/curl virus/critical/curl40.jpg,train,cotton
+cotton/curl virus/critical/curl47.jpg,train,cotton
+cotton/curl virus/critical/curl47.png,train,cotton
+cotton/curl virus/mild/20241029_133531.jpg,train,cotton
+cotton/curl virus/mild/20241029_135328.jpg,test,cotton
+cotton/curl virus/mild/20241029_140314.jpg,train,cotton
+cotton/curl virus/mild/20241029_141100.jpg,train,cotton
+cotton/curl virus/mild/20241029_142230.jpg,val,cotton
+cotton/curl virus/mild/20241029_142421.jpg,train,cotton
+cotton/curl virus/mild/20241029_145723.jpg,val,cotton
+cotton/curl virus/mild/20241029_153400.jpg,train,cotton
+cotton/curl virus/mild/20241029_153600.jpg,train,cotton
+cotton/curl virus/moderate/20241029_142048.jpg,train,cotton
+cotton/curl virus/moderate/20241029_142111.jpg,train,cotton
+cotton/curl virus/moderate/20241029_150804.jpg,test,cotton
+cotton/curl virus/moderate/20241029_150855.jpg,train,cotton
+cotton/curl virus/moderate/20241029_153930.jpg,train,cotton
+cotton/fussarium wilt/critical/done23.png,train,cotton
+cotton/fussarium wilt/critical/fus101.jpg,test,cotton
+cotton/fussarium wilt/critical/fus102.jpg,train,cotton
+cotton/fussarium wilt/critical/fus136.jpg,train,cotton
+cotton/fussarium wilt/critical/fus138.jpg,train,cotton
+cotton/fussarium wilt/critical/fus258.jpg,test,cotton
+cotton/fussarium wilt/critical/fus259.jpg,train,cotton
+cotton/fussarium wilt/critical/fus294.jpg,train,cotton
+cotton/fussarium wilt/critical/fus33.jpg,test,cotton
+cotton/fussarium wilt/critical/fus38.jpg,train,cotton
+cotton/fussarium wilt/critical/fus82.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_133854.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_135119.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_135159.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_135604.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_135712.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_135927.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_140625.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_141523.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_145531.jpg,test,cotton
+cotton/fussarium wilt/mild/20241029_145543.jpg,test,cotton
+cotton/fussarium wilt/mild/20241029_145648.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_150817.jpg,val,cotton
+cotton/fussarium wilt/mild/20241029_150954.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_151746.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_152440.jpg,train,cotton
+cotton/fussarium wilt/mild/20241029_152647.jpg,val,cotton
+cotton/fussarium wilt/mild/20241029_153259.jpg,test,cotton
+cotton/fussarium wilt/mild/20241029_153302.jpg,test,cotton
+cotton/fussarium wilt/mild/20241029_153824.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_134025.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_134131.jpg,val,cotton
+cotton/fussarium wilt/moderate/20241029_135453.jpg,test,cotton
+cotton/fussarium wilt/moderate/20241029_140059.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_140947.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_141657.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_142146.jpg,val,cotton
+cotton/fussarium wilt/moderate/20241029_145749.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_145959.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_150237.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_150824.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_151003.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_151538.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_151549.jpg,val,cotton
+cotton/fussarium wilt/moderate/20241029_152313.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_152846.jpg,train,cotton
+cotton/fussarium wilt/moderate/20241029_153946.jpg,test,cotton

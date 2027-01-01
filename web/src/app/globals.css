@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-cream text-ink antialiased font-sans; }
+  h1, h2, h3 { @apply font-display text-forest-900 tracking-tight; }
+  :focus-visible { @apply outline-none ring-2 ring-forest-500 ring-offset-2 ring-offset-cream; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl bg-white/90 border border-cream-300/70 shadow-card; }
+  .label { @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-400; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs font-medium; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-forest text-cream hover:bg-forest-900 shadow-lift; }
+  .btn-ghost { @apply btn text-forest hover:bg-forest-50; }
+  .skeleton { @apply rounded-lg bg-[linear-gradient(90deg,#EDE9DD_0%,#F7F5EF_50%,#EDE9DD_100%)] bg-[length:800px_100%] animate-shimmer; }
+  .leaf-grid { background-image: radial-gradient(rgba(31,77,58,0.07) 1px, transparent 1px); background-size: 18px 18px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Under the hood: the summary callout is a blockquote; no typographic quote marks */
+.prose blockquote p:first-of-type::before,
+.prose blockquote p:last-of-type::after { content: none; }
