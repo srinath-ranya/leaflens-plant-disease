@@ -1,3 +1,5 @@
+<img src="figures/caterpillar.svg" alt="A caterpillar eating a leaf" width="200">
+
 # LeafLens: plant disease diagnosis from leaf photos
 
 [![Trained models: release v1.0](https://img.shields.io/badge/trained%20models-release%20v1.0-1F4D3A)](https://github.com/srinath-ranya/leaflens-plant-disease/releases/tag/v1.0)
